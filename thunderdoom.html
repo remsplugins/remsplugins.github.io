@@ -46,15 +46,27 @@ footer{text-align:center;padding:40px;font:12px system-ui;color:#5d5767}
 .ytb{aspect-ratio:16/9;max-width:900px;margin:auto;border:1px solid #2d2a33;border-radius:10px;background:url(img/thunderdoom/g_zombie.jpg) center/cover;position:relative}
 .ytb:after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:70px;color:#fff;text-shadow:0 0 30px #c1121f;background:#0008}
 @media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.btn{width:100%;text-align:center}nav span:last-child{display:none}}
-</style><style>nav a{color:#999;text-decoration:none;margin-left:22px}nav a:hover{color:#fff}nav>a:first-child{margin:0;color:var(--bone);font-weight:700}.credits{max-width:860px;margin:auto;text-align:center;font:15px/1.7 system-ui;color:#b9b2c3}.credits b{color:var(--bone)}.btn.b2{border-color:#ffdd00;color:#ffdd00}.shot img{aspect-ratio:auto}</style></head></head><body><div class="fond"></div><div class="fog"></div>
+</style><style>nav a{color:#999;text-decoration:none;margin-left:22px}nav a:hover{color:#fff}nav>a:first-child{margin:0;color:var(--bone);font-weight:700}.credits{max-width:860px;margin:auto;text-align:center;font:15px/1.7 system-ui;color:#b9b2c3}.credits b{color:var(--bone)}.btn.b2{border-color:#ffdd00;color:#ffdd00}.shot img{aspect-ratio:auto}</style><style>
+dialog.pact{background:linear-gradient(#1a0509,#0b0609);color:var(--bone);border:1px solid #c1121f;border-radius:12px;padding:0;max-width:460px;width:calc(100% - 32px);box-shadow:0 0 60px #c1121f66}
+dialog.pact::backdrop{background:#000c}
+.pact form{display:grid;gap:14px;padding:30px 26px 24px;position:relative;font:15px/1.5 system-ui}
+.pact h2{margin:0;font-size:34px}.pact .sub{color:#c9c2d2;text-align:center;margin:0}
+.pact label.fe{display:grid;gap:6px;font-weight:600}
+.pact input[type=email]{background:#0b0a0e;border:1px solid #4a4455;border-radius:4px;padding:14px 16px;color:var(--bone);font:16px system-ui}
+.pact .opt{display:flex;gap:10px;align-items:flex-start;color:#c9c2d2;font-size:14px}.pact .opt small{display:block;color:#8a8494}
+.pact .hp{position:absolute;left:-9999px}.pact .err{color:#ff4d5a;min-height:1em;margin:0}
+.pact .legal{font-size:12px;color:#8a8494;margin:0;text-align:center}
+.pact .close{position:absolute;top:8px;right:12px;background:none;border:0;color:#999;font-size:28px;cursor:pointer}
+.pact button.btn{border:0;cursor:pointer;width:100%}
+</style></head></head><body><div class="fond"></div><div class="fog"></div>
 <nav><a href="./">Rems Plugins</a><span><a href="plugins.html">Plugins</a><a href="help.html">Install</a><a href="help.html#changelog">What's new</a></span></nav>
 <header class="hero">
 <div class="tag">Sample instrument · VST3 · v1.2.0</div>
 <h1>THUNDERDOOM</h1>
 <p class="sub">Horror stabs that haunt your tracks. 149 factory samples, 16 layers, 6 animated monsters.</p>
 <div class="shot"><img src="img/thunderdoom/spider.jpg" alt="Thunderdoom interface, Venimeuse spider skin"></div>
-<div class="cta"><a class="btn b1" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download for free</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div>
-<p class="note">Stereo VST3 · Windows installer · macOS 12+ (Apple Silicon) · Linux · pay what you want, from €0</p></header>
+<div class="cta"><a class="btn b1 js-get" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download for free</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div>
+<p class="note">Stereo VST3 · Windows installer · macOS 12+ (Apple Silicon) · Linux · free, download link sent by e-mail</p></header>
 <section><h2>PICK YOUR NIGHTMARE</h2>
 <div class="grid">
 <div class="card"><img src="img/thunderdoom/g_vampire.jpg" alt="Noctifer skin" loading="lazy"><span>Noctifer · Vampire</span><em>ANIMATED</em></div>
@@ -76,7 +88,38 @@ footer{text-align:center;padding:40px;font:12px system-ui;color:#5d5767}
 <div class="f"><i>🔁</i><b>Delay &amp; Master</b><p>10–2000 ms tempo-synced delay with ping-pong. Master volume, velocity, pitch bend, portamento</p></div></div></section>
 <section><h2>SAVE THE DEAD</h2>
 <p style="text-align:center;font:16px/1.6 system-ui;color:#c9c2d2;max-width:760px;margin:auto">Save and load native <b>.rstabs</b> presets, or V2 <b>.fxp / .fxb</b> presets and banks. Your DAW project remembers every setting, solo, skin and imported sample path. Switch skins from the Skins menu: all six are animated and include the Rems Plugins logo.</p></section>
-<section><div class="mail"><h2>WAKE THE DEAD</h2><p>Get the Windows installer, the macOS and the Linux builds on Gumroad. Free, or pay what you want to support the next plugins.</p>
-<div class="form"><a class="btn b1" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download Thunderdoom</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div></div></section>
+<section><div class="mail"><h2>WAKE THE DEAD</h2><p>Enter your e-mail and the download link (Windows installer, macOS and Linux) lands in your inbox. Free, or pay what you want on Gumroad.</p>
+<div class="form"><a class="btn b1 js-get" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download Thunderdoom</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div></div></section>
 <section><h2>CREDITS</h2><div class="credits"><p>All factory samples come from the sound bank of <b>RaveGenerator 2</b>, brought to VST3 by Rems Plugins so everyone can use them. Full credit to its authors.</p><p>The style is inspired by the <b>Thunderdome</b> Rave / Trance compilations. Full credit to Thunderdome and its artists.</p></div></section>
-<footer>© 2026 Rems Plugins — <a href="./" style="color:#8a8494">remsplugins.com</a> · VST is a trademark of Steinberg Media Technologies GmbH.</footer></body></html>
+<footer>© 2026 Rems Plugins — <a href="./" style="color:#8a8494">remsplugins.com</a> · VST is a trademark of Steinberg Media Technologies GmbH.</footer><dialog class="pact" id="signup" aria-labelledby="su-title">
+<form id="su-form" method="POST" action="https://83624506.sibforms.com/serve/MUIFAN_WyaaUH5Z0lbwXbVX_YcAFNX6VfHq2Nww8DHknzbPEiCoAW1c3AGlO2kpV3NpUQsEDpf5l5u9Fw0Czt9om9z7XKTu-pmeGZITmLzNm7wC0bGyJLZBogCXWrg0lKv54tunbL1cuIG0TaRRueIEb7KFnArieJNlLD3tZt7gNE5r4k5bk3nSfBsD-qzn0ie843WvH16SoYZXCow==" novalidate>
+<button class="close" type="button" id="su-close" aria-label="Close">×</button>
+<h2 id="su-title">WAKE THE DEAD</h2>
+<p class="sub">Leave your e-mail and the Thunderdoom download link lands in your inbox.</p>
+<label class="fe">Email address<input type="email" name="EMAIL" id="su-email" autocomplete="email" placeholder="you@example.com" required></label>
+<label class="opt"><input type="checkbox" name="NEWSLETTER" value="1"><span>I agree to receive emails from Rems Plugins about new products and updates<small>Optional, not needed for the download. Unsubscribe anytime with one click.</small></span></label>
+<input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="locale" value="en">
+<p class="err" id="su-err" role="alert"></p>
+<button class="btn b1" type="submit" id="su-go">Send me Thunderdoom</button>
+<p class="legal">We use your email to send you the download and, only if you tick the box, news. Emails are sent with Brevo. No spam, ever.</p>
+</form></dialog>
+<script>
+(function(){
+var dlg=document.getElementById('signup'),fm=document.getElementById('su-form'),em=document.getElementById('su-email'),er=document.getElementById('su-err'),go=document.getElementById('su-go');
+var DEST='merci.html?p=Thunderdoom';
+if(!dlg||typeof dlg.showModal!=='function')return;
+document.querySelectorAll('.js-get').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();er.textContent='';dlg.showModal();em.focus();});});
+document.getElementById('su-close').addEventListener('click',function(){dlg.close();});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+fm.addEventListener('submit',function(e){
+e.preventDefault();var v=em.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){er.textContent='Please enter a valid email address.';em.focus();return;}
+go.disabled=true;go.textContent='Summoning…';er.textContent='';
+var done=false;function next(){if(!done){done=true;location.href=DEST;}}
+try{fetch(fm.action,{method:'POST',body:new FormData(fm),mode:'no-cors'}).then(next,function(){done=true;clearTimeout(t);go.disabled=false;go.textContent='Send me Thunderdoom';er.textContent='Something went wrong. Please check your connection and try again.';});
+var t=setTimeout(next,8000);}catch(x){fm.submit();}
+});
+})();
+</script>
+</body></html>
