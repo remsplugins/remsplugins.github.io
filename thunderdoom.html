@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png?v=2">
+<title>Thunderdoom · Free horror sample instrument VST3 | Rems Plugins</title>
+<meta name="description" content="Thunderdoom: a free VST3 horror sample instrument with 149 factory samples, 16 layers and six animated skins. Windows, macOS and Linux.">
+<meta property="og:title" content="Thunderdoom · Horror sample instrument"><meta property="og:description" content="Free VST3. 149 samples, 16 layers, 6 animated monsters."><meta property="og:image" content="https://remsplugins.com/img/thunderdoom/og.jpg"><meta property="og:type" content="website">
+<link rel="canonical" href="https://remsplugins.com/thunderdoom.html">
+<style>
+:root{--bg:#07060a;--red:#c1121f;--green:#7CFC00;--purple:#8b2fc9;--bone:#e9e2d0}
+*{box-sizing:border-box;margin:0}
+body{background:#07060a;color:var(--bone);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}html{overflow-x:hidden}
+.fog{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 0,#2a0a3a55,transparent 60%),radial-gradient(ellipse at 50% 100%,#3a050855,transparent 60%);pointer-events:none}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;padding:18px 5vw;font:600 13px system-ui;letter-spacing:.15em;color:#999;text-transform:uppercase}
+nav b{color:var(--bone)}
+.hero{position:relative;text-align:center;padding:40px 5vw 60px}
+.fond{position:fixed;inset:-30px;background:url(img/thunderdoom/fond.jpg) center/cover;filter:blur(5px) saturate(1.3) brightness(.85);z-index:-1}.fond:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 40%,#07060a99)}
+.hero>*{position:relative}
+.tag{display:inline-block;border:1px solid var(--red);color:#ff4d5a;padding:6px 14px;font:700 12px system-ui;letter-spacing:.3em;text-transform:uppercase;border-radius:3px;box-shadow:0 0 18px #c1121f66}
+h1{font:900 clamp(40px,10.5vw,150px)/1 Impact,'Arial Black',sans-serif;letter-spacing:.02em;margin:18px 0 6px;color:#e9e2d0;text-shadow:0 0 30px #c1121f,0 4px 0 #6b0a12,0 0 80px #8b2fc9}
+.sub{font:italic clamp(16px,2.2vw,26px) Georgia;color:#cdbfa8;margin-bottom:28px}
+.shot{max-width:1000px;margin:0 auto;border:2px solid #2d2a33;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #000,0 0 70px #8b2fc988,0 30px 80px #000}
+.shot img{width:100%;display:block}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{font:800 16px system-ui;letter-spacing:.12em;text-transform:uppercase;padding:16px 30px;border-radius:4px;text-decoration:none;color:#fff}
+.b1{background:linear-gradient(#e0212f,#8c0c16);box-shadow:0 0 28px #c1121f99}
+.b2{border:1px solid #6e6a78;color:var(--bone)}
+.note{font:13px system-ui;color:#8a8494;margin-top:12px}
+section{padding:60px 5vw;max-width:1180px;margin:auto}
+h2{font:900 clamp(28px,4vw,46px) Impact,'Arial Black',sans-serif;letter-spacing:.04em;text-align:center;margin-bottom:34px;color:var(--bone);text-shadow:0 0 18px #c1121f88}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;border-radius:8px;overflow:hidden;border:1px solid #2d2a33;background:#000}
+.card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.card span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,#000d);font:800 14px system-ui;letter-spacing:.2em;text-transform:uppercase}
+.card em{position:absolute;top:8px;right:8px;background:#c1121f;font:700 10px system-ui;padding:3px 7px;border-radius:3px;font-style:normal;letter-spacing:.1em}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.f{border:1px solid #2d2a33;background:#0e0c12;padding:22px 16px;border-radius:8px;text-align:center}
+.f i{font-style:normal;font-size:30px;display:block;margin-bottom:10px}
+.f b{font:800 14px system-ui;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:6px;color:var(--green)}
+.f p{font:13px/1.4 system-ui;color:#a39dae}
+.mail{text-align:center;border:1px solid #6b0a12;background:linear-gradient(#1a0509,#0b0609);border-radius:12px;padding:44px 5vw;box-shadow:0 0 60px #c1121f33}
+.mail p{font:16px system-ui;color:#c9c2d2;margin-bottom:22px}
+.form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.form div{background:#0b0a0e;border:1px solid #4a4455;border-radius:4px;padding:16px 20px;min-width:min(340px,100%);font:15px system-ui;color:#756f80;text-align:left}
+.coffee{text-align:center;margin-top:30px;font:14px system-ui;color:#a39dae}
+.coffee a{color:#ffdd00;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:40px;font:12px system-ui;color:#5d5767}
+.ytb{aspect-ratio:16/9;max-width:900px;margin:auto;border:1px solid #2d2a33;border-radius:10px;background:url(img/thunderdoom/g_zombie.jpg) center/cover;position:relative}
+.ytb:after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:70px;color:#fff;text-shadow:0 0 30px #c1121f;background:#0008}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.feat{grid-template-columns:repeat(2,1fr)}.btn{width:100%;text-align:center}nav span:last-child{display:none}}
+</style><style>nav a{color:#999;text-decoration:none;margin-left:22px}nav a:hover{color:#fff}nav>a:first-child{margin:0;color:var(--bone);font-weight:700}.credits{max-width:860px;margin:auto;text-align:center;font:15px/1.7 system-ui;color:#b9b2c3}.credits b{color:var(--bone)}.btn.b2{border-color:#ffdd00;color:#ffdd00}.shot img{aspect-ratio:auto}</style></head></head><body><div class="fond"></div><div class="fog"></div>
+<nav><a href="./">Rems Plugins</a><span><a href="plugins.html">Plugins</a><a href="help.html">Install</a><a href="help.html#changelog">What's new</a></span></nav>
+<header class="hero">
+<div class="tag">Sample instrument · VST3 · v1.2.0</div>
+<h1>THUNDERDOOM</h1>
+<p class="sub">Horror stabs that haunt your tracks. 149 factory samples, 16 layers, 6 animated monsters.</p>
+<div class="shot"><img src="img/thunderdoom/spider.jpg" alt="Thunderdoom interface, Venimeuse spider skin"></div>
+<div class="cta"><a class="btn b1" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download for free</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div>
+<p class="note">Stereo VST3 · Windows installer · macOS 12+ (Apple Silicon) · Linux · pay what you want, from €0</p></header>
+<section><h2>PICK YOUR NIGHTMARE</h2>
+<div class="grid">
+<div class="card"><img src="img/thunderdoom/g_vampire.jpg" alt="Noctifer skin" loading="lazy"><span>Noctifer · Vampire</span><em>ANIMATED</em></div>
+<div class="card"><img src="img/thunderdoom/g_mummy.jpg" alt="Sarcophage skin" loading="lazy"><span>Sarcophage · Mummy</span><em>ANIMATED</em></div>
+<div class="card"><img src="img/thunderdoom/g_zombie.jpg" alt="Ferrailleur skin" loading="lazy"><span>Ferrailleur · Cyborg</span><em>ANIMATED</em></div>
+<div class="card"><img src="img/thunderdoom/g_doll.jpg" alt="Porcelaine skin" loading="lazy"><span>Porcelaine · Doll</span><em>ANIMATED</em></div>
+<div class="card"><img src="img/thunderdoom/g_spider.jpg" alt="Venimeuse skin" loading="lazy"><span>Venimeuse · Spider</span><em>ANIMATED</em></div>
+<div class="card"><img src="img/thunderdoom/g_clown.jpg" alt="Rictus skin" loading="lazy"><span>Rictus · Clown</span><em>ANIMATED</em></div></div></section>
+
+<section><h2>UNDER THE SKIN</h2>
+<div class="feat">
+<div class="f"><i>🩸</i><b>149 samples</b><p>Factory sounds and 128 preset slots, sourced from the RaveGenerator 2 sound bank</p></div>
+<div class="f"><i>🎹</i><b>16 layers</b><p>128 shared voices. Each layer listens to all MIDI channels or just one</p></div>
+<div class="f"><i>📂</i><b>Drag &amp; drop</b><p>Import your own WAV, AIFF and FLAC samples</p></div>
+<div class="f"><i>🎚</i><b>Mixer</b><p>Volume, pan, ±24 st transpose, ±100 cents fine tune, MIDI channel per layer</p></div>
+<div class="f"><i>📈</i><b>Amp &amp; Pitch ADSR</b><p>Volume envelope plus pitch envelope up to ±48 semitones</p></div>
+<div class="f"><i>〰</i><b>Wave / Loop</b><p>Zoom, start point, loop and editable points</p></div>
+<div class="f"><i>🧪</i><b>Sample FX</b><p>Reverse, linear interpolation, AKAIZE-style stretch, Expand ×2 to ×8</p></div>
+<div class="f"><i>🔁</i><b>Delay &amp; Master</b><p>10–2000 ms tempo-synced delay with ping-pong. Master volume, velocity, pitch bend, portamento</p></div></div></section>
+<section><h2>SAVE THE DEAD</h2>
+<p style="text-align:center;font:16px/1.6 system-ui;color:#c9c2d2;max-width:760px;margin:auto">Save and load native <b>.rstabs</b> presets, or V2 <b>.fxp / .fxb</b> presets and banks. Your DAW project remembers every setting, solo, skin and imported sample path. Switch skins from the Skins menu: all six are animated and include the Rems Plugins logo.</p></section>
+<section><div class="mail"><h2>WAKE THE DEAD</h2><p>Get the Windows installer, the macOS and the Linux builds on Gumroad. Free, or pay what you want to support the next plugins.</p>
+<div class="form"><a class="btn b1" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download Thunderdoom</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div></div></section>
+<section><h2>CREDITS</h2><div class="credits"><p>All factory samples come from the sound bank of <b>RaveGenerator 2</b>, brought to VST3 by Rems Plugins so everyone can use them. Full credit to its authors.</p><p>The style is inspired by the <b>Thunderdome</b> Rave / Trance compilations. Full credit to Thunderdome and its artists.</p></div></section>
+<footer>© 2026 Rems Plugins — <a href="./" style="color:#8a8494">remsplugins.com</a> · VST is a trademark of Steinberg Media Technologies GmbH.</footer></body></html>
