@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="css/site.css?v=2">
+<link rel="stylesheet" href="css/sunrise.css?v=3">
 <title>Install guide and what's new · Rems Plugins</title>
 <meta name="description" content="How to install Rems plug-ins on macOS, Windows and Linux, what to do if macOS blocks a plug-in, and the release notes.">
 <link rel="canonical" href="https://remsplugins.com/help.html">
@@ -21,11 +22,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rems Plugins">
 <meta name="twitter:card" content="summary_large_image">
+<style>body.sunrise .cmd{background:#1c1c21;border:1px solid rgba(255,255,255,.1)}body.sunrise .cmd pre{color:#e4e4e7}</style>
 </head>
-<body>
+<body class="sunrise">
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="./" aria-label="Rems Plugins, home"><img src="img/brand/rems-plugins-logo-on-light.png" alt="Rems Plugins" width="227" height="38" style="display:block;height:38px;width:auto"></a>
-  <nav class="nav" aria-label="Main"><div class="nav-dd"><a class="nav-dd-btn" href="plugins.html" aria-haspopup="true">Plugins <span aria-hidden="true">▾</span></a><div class="nav-menu"><a href="plugins.html">All plugins</a><a href="revolution.html">Revolution</a><a href="radtune95.html">RADTUNE 95</a><a href="lucky-beats.html">Lucky Beats</a><a href="mixpilot.html">MixPilot</a><a href="halcyon.html">Halcyon</a><a href="synthoween.html">Synth'O'Ween</a><a href="sampletuned.html">SampleTuned</a></div></div><a href="revolution.html" class="hot">Revolution</a><a href="avent.html">Advent calendar</a><a href="help.html" aria-current="page">Install</a><a href="help.html#changelog">What's new</a></nav>
+  <a class="brand" href="./" aria-label="Rems Plugins, home"><img src="img/brand/rems-mark-dark.png" alt="" width="52" height="34">REMS PLUGINS</a>
+  <nav class="nav" aria-label="Main"><div class="nav-dd"><a class="nav-dd-btn" href="plugins.html" aria-haspopup="true">Plugins <span aria-hidden="true">▾</span></a><div class="nav-menu"><a href="plugins.html">All plugins</a><a href="revolution.html">Revolution</a><a href="radtune95.html">RADTUNE 95</a><a href="lucky-beats.html">Lucky Beats</a><a href="mixpilot.html">MixPilot</a><a href="halcyon.html">Halcyon</a><a href="synthoween.html">Synth'O'Ween</a><a href="thunderdoom.html">Thunderdoom</a><a href="sampletuned.html">SampleTuned</a></div></div><a href="revolution.html" class="hot">Revolution</a><a href="avent.html">Advent calendar</a><a href="help.html" aria-current="page">Install</a><a href="help.html#changelog">What's new</a></nav>
   <div class="head-cta"><a class="btn btn-coffee btn-sm" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">Buy me a coffee</a></div>
 </div></header>
 
@@ -60,6 +62,96 @@
     <p class="kicker">What's new</p>
     <h2 class="h2" style="margin-bottom:32px">Release notes</h2>
     <div class="log">
+    <article class="panel">
+      <h3>Thunderdoom</h3>
+      <p class="meta" style="margin-top:-8px">Horror sample instrument</p>
+      <div class="rel">
+        <span class="v">v1.2.0<span class="latest">LATEST</span></span><span class="d">Nov 30, 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>First public release: stereo VST3 sample instrument for Windows (installer), macOS 12+ (Apple Silicon) and Linux.</span></li>
+          <li><span class="k k-new">New</span><span>149 factory samples from the RaveGenerator 2 sound bank and 128 preset slots.</span></li>
+          <li><span class="k k-new">New</span><span>16 stackable layers, 128 shared voices, each layer on all MIDI channels or just one.</span></li>
+          <li><span class="k k-new">New</span><span>Import your own WAV, AIFF and FLAC samples by drag and drop.</span></li>
+          <li><span class="k k-new">New</span><span>Mixer, Amp and Pitch ADSR, Wave / Loop editor, Sample FX (reverse, AKAIZE-style stretch, Expand), tempo-synced ping-pong Delay and Master section.</span></li>
+          <li><span class="k k-new">New</span><span>Native .rstabs presets plus .fxp / .fxb support, and six animated skins: Noctifer, Sarcophage, Ferrailleur, Porcelaine, Venimeuse and Rictus.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Revolution</h3>
+      <p class="meta" style="margin-top:-8px">Wavetable synthesizer (formerly Halcyon)</p>
+      <div class="rel">
+        <span class="v">v1.5.0<span class="latest">LATEST</span></span><span class="d">Dec 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>Slow glide: portamento up to 8 s, and the GLIDE button opens Shape (Smooth, Steps, Robot), Curve, Cascade, Order and Pairing options with an animated preview.</span></li>
+          <li><span class="k k-new">New</span><span>Multiband page: three bands with movable crossovers on a live spectrum, each with its own shaper, effect, width, pan, solo and mute.</span></li>
+          <li><span class="k k-imp">Improved</span><span>Default settings sound exactly like before, so existing presets and projects do not change.</span></li>
+        </ul>
+      </div>
+      <div class="rel">
+        <span class="v">v1.4</span><span class="d">Nov 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>Halcyon becomes Revolution: projects, user presets, samples and favourites carry over.</span></li>
+          <li><span class="k k-new">New</span><span>New interface with a sidebar, compact Mod Matrix / Effects / Arpeggiator modules, pitch and mod wheels, and new skins.</span></li>
+          <li><span class="k k-new">New</span><span>3,000 presets (658 new, including disco, house and funk keys), visualizers, Photo Reveal and the Pump sidechain effect.</span></li>
+          <li><span class="k k-new">New</span><span>Drag a macro name onto any knob to modulate it. 7-day free trial, then a Gumroad licence.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>RADTUNE 95</h3>
+      <p class="meta" style="margin-top:-8px">Vocal pitch correction</p>
+      <div class="rel">
+        <span class="v">v1.2.0<span class="latest">LATEST</span></span><span class="d">Dec 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>NATURAL keeps your own pitch curve (vibrato and slides survive), and FORMANT KEEP preserves your vocal timbre.</span></li>
+          <li><span class="k k-new">New</span><span>TALKBOX: a built-in saw synth shaped by your voice, played from MIDI or following your corrected melody, with Octave, Glide, Mouth, Drive and Mix.</span></li>
+          <li><span class="k k-imp">Improved</span><span>Projects saved with v1.1 reopen with the new features switched off.</span></li>
+        </ul>
+      </div>
+      <div class="rel">
+        <span class="v">v1.1.0</span><span class="d">Nov 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>First release: real-time pitch correction with a Windows 95 look, robot mode, doubler, choir and presets.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Lucky Beats</h3>
+      <p class="meta" style="margin-top:-8px">Slot-machine beat generator</p>
+      <div class="rel">
+        <span class="v">v1.4.1<span class="latest">LATEST</span></span><span class="d">Oct 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>Play the reels with your own VST3 or AU synths.</span></li>
+        </ul>
+      </div>
+      <div class="rel">
+        <span class="v">v1.0</span><span class="d">Oct 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>First release: pull the lever for an instrument, a groove and a key, then drag the loop into your DAW as MIDI or WAV.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>SampleTuned</h3>
+      <p class="meta" style="margin-top:-8px">Sample browser</p>
+      <div class="rel">
+        <span class="v">v1.2<span class="latest">LATEST</span></span><span class="d">Nov 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>Sorts your sample library by key and type on a colour map. Hover to listen, drag into your DAW.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="panel">
+      <h3>Synth'O'Ween</h3>
+      <p class="meta" style="margin-top:-8px">Halloween synth</p>
+      <div class="rel">
+        <span class="v">v1.0.0<span class="latest">LATEST</span></span><span class="d">Oct 2026</span>
+        <ul>
+          <li><span class="k k-new">New</span><span>First release: a free horror synth with 25 sounds synthesized from scratch, haunted filters and cursed effects.</span></li>
+        </ul>
+      </div>
+    </article>
     <article class="panel">
       <h3>Halcyon</h3>
       <p class="meta" style="margin-top:-8px">Wavetable synthesizer</p>
@@ -162,7 +254,7 @@
 <footer class="site-foot"><div class="wrap">
   <div class="cols">
     <div><img src="img/brand/rems-plugins-logo-on-light.png" alt="Rems Plugins" width="203" height="34" style="display:block;height:34px;width:auto"></div>
-    <div><h4>Plug-ins</h4><a href="revolution.html">Revolution</a><a href="radtune95.html">RADTUNE 95</a><a href="lucky-beats.html">Lucky Beats</a><a href="mixpilot.html">MixPilot</a><a href="halcyon.html">Halcyon</a><a href="synthoween.html">Synth'O'Ween</a><a href="sampletuned.html">SampleTuned</a><a href="plugins.html">All plug-ins</a></div>
+    <div><h4>Plug-ins</h4><a href="revolution.html">Revolution</a><a href="radtune95.html">RADTUNE 95</a><a href="lucky-beats.html">Lucky Beats</a><a href="mixpilot.html">MixPilot</a><a href="halcyon.html">Halcyon</a><a href="synthoween.html">Synth'O'Ween</a><a href="thunderdoom.html">Thunderdoom</a><a href="sampletuned.html">SampleTuned</a><a href="plugins.html">All plug-ins</a></div>
     <div><h4>Help</h4><a href="help.html">Install guide</a><a href="help.html#macos">If macOS blocks a plug-in</a><a href="help.html#changelog">What's new</a></div>
     <div><h4>Community</h4><a href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">Buy me a coffee</a><a href="./#newsletter">Newsletter</a></div>
   </div>
