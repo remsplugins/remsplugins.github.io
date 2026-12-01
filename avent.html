@@ -173,7 +173,7 @@ dialog.win::backdrop{background:rgba(10,10,14,.7)}
     ['5 keys "Fireplace"','Presets','downloads/avent/day07-fireplace-keys.zip'],['SampleTuned 1.2.2, free update','Update',null,'Your gift: the SampleTuned 1.2.2 update, free. BPM range filter for loops, improved sample map, smoother library scan.'],['4 Live pad sets','Presets','downloads/avent/day09-live-pads.zip'],
     ['10 wavetables "Vocal Formants"','Wavetables','downloads/avent/day10-vocal-formants-wavetables.zip'],['5 plucks "Ice"','Presets','downloads/avent/day11-ice-plucks.zip'],['"Lo-fi Christmas" loops, 85 BPM','Loops',null],
     ['5 cinematic pads','Presets','downloads/avent/day13-cinematic-pads.zip'],['8 wavetables "Tape"','Wavetables','downloads/avent/day14-tape-wavetables.zip'],['5 synthwave basses','Presets','downloads/avent/day15-synthwave-basses.zip'],
-    ['RADTUNE 95 1.2, free update','Update',null,'Your gift: the RADTUNE 95 1.2 update, free.'],['5 synth brass','Presets','downloads/avent/day17-jump-brass.zip'],['10 wavetables "Digital Grit"','Wavetables','downloads/avent/day18-digital-grit-wavetables.zip'],
+    ['RADTUNE 95 1.2, free update','Update','https://remsplugins.gumroad.com/l/radtune95','Your gift: the RADTUNE 95 1.2 update, free.'],['5 synth brass','Presets','downloads/avent/day17-jump-brass.zip'],['10 wavetables "Digital Grit"','Wavetables','downloads/avent/day18-digital-grit-wavetables.zip'],
     ['5 ambient drones','Presets','downloads/avent/day19-ambient-drones.zip'],['"Melodic House" loops, 124 BPM','Loops',null],['5 supersaw leads','Presets','downloads/avent/day21-supersaw-leads.zip'],
     ['8 wavetables "Choir"','Wavetables','downloads/avent/day22-choir-wavetables.zip'],['8 wavetables "Techno Metal"','Wavetables','downloads/avent/day23-techno-metal-wavetables.zip'],['Big surprise !!!','Surprise',null,'Your Christmas gift: the Revolution 1.5 update, free, plus the Best of the 24 pack.']
   ];
@@ -233,7 +233,7 @@ dialog.win::backdrop{background:rgba(10,10,14,.7)}
 
   // email once: after that, every box downloads directly on this browser
   var dlg=document.getElementById('signup'),fm=document.getElementById('su-form'),em=document.getElementById('su-email'),er=document.getElementById('su-err'),go=document.getElementById('su-go'),label=go.textContent,pending=null;
-  function fetchFile(url){var a=document.createElement('a');a.href=url;a.download='';document.body.appendChild(a);a.click();a.remove();}
+  function fetchFile(url){if(/^https?:/.test(url)){window.open(url,'_blank','noopener');return;}var a=document.createElement('a');a.href=url;a.download='';document.body.appendChild(a);a.click();a.remove();}
   function download(url){if(get(BREVO_OK)==='1'||typeof dlg.showModal!=='function'){fetchFile(url);return;}pending=url;er.textContent='';dlg.showModal();em.focus();}
   function unlock(){set(BREVO_OK,'1');dlg.close();if(pending)fetchFile(pending);pending=null;}
   document.getElementById('su-close').addEventListener('click',function(){dlg.close();});
