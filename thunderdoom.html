@@ -59,6 +59,7 @@ dialog.pact::backdrop{background:#000c}
 .pact .close{position:absolute;top:8px;right:12px;background:none;border:0;color:#999;font-size:28px;cursor:pointer}
 .pact button.btn{border:0;cursor:pointer;width:100%}
 .vid{max-width:1000px;margin:0 auto;aspect-ratio:16/9;background:#000;border:2px solid #2d2a33;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px #000,0 0 70px #8b2fc988,0 30px 80px #000}.vid iframe{width:100%;height:100%;border:0;display:block}
+.smp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:1000px;margin:26px auto 0}.smp div{border:1px solid #2d2a33;border-radius:10px;padding:14px;background:#0b0a0e}.smp b{display:block;font:800 13px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin-bottom:8px}.smp audio{width:100%}
 </style></head></head><body><div class="fond"></div><div class="fog"></div>
 <nav><a href="./">Rems Plugins</a><span><a href="plugins.html">Plugins</a><a href="help.html">Install</a><a href="help.html#changelog">What's new</a></span></nav>
 <header class="hero">
@@ -69,7 +70,7 @@ dialog.pact::backdrop{background:#000c}
 <div class="cta"><a class="btn b1 js-get" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download for free</a><a class="btn b2" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></div>
 <p class="note">Stereo VST3 · Windows installer · macOS 12+ (Apple Silicon) · Linux · free, download link sent by e-mail</p></header>
 <section><h2>HEAR THE DEAD</h2>
-<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/Wq8hLVXy82Y?rel=0" title="Thunderdoom: 35 stab presets demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></section>
+<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/Wq8hLVXy82Y?rel=0" title="Thunderdoom: 35 stab presets demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="smp"><div><b>Sample 1</b><audio controls preload="none" src="audio/thunderdoom-1.mp3"></audio></div><div><b>Sample 2</b><audio controls preload="none" src="audio/thunderdoom-2.mp3"></audio></div><div><b>Sample 3</b><audio controls preload="none" src="audio/thunderdoom-3.mp3"></audio></div><div><b>Sample 4</b><audio controls preload="none" src="audio/thunderdoom-4.mp3"></audio></div></div></section>
 <section><h2>PICK YOUR NIGHTMARE</h2>
 <div class="grid">
 <div class="card"><img src="img/thunderdoom/g_vampire.jpg" alt="Noctifer skin" loading="lazy"><span>Noctifer · Vampire</span><em>ANIMATED</em></div>
@@ -125,4 +126,4 @@ var t=setTimeout(next,8000);}catch(x){fm.submit();}
 });
 })();
 </script>
-</body></html>
+<script>document.addEventListener("play",e=>{document.querySelectorAll(".smp audio").forEach(a=>{if(a!==e.target)a.pause()})},true)</script></body></html>
