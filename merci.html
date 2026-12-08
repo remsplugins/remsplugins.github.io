@@ -28,6 +28,9 @@ h2{font-size:24px;margin:0 0 10px;line-height:1.2}
 .b{display:inline-flex;align-items:center;gap:8px;border-radius:40px;padding:13px 24px;font-weight:700;background:linear-gradient(90deg,var(--g1),var(--g2));color:var(--ink);text-decoration:none;margin:0 6px 10px 0;font-size:16px}
 .b:hover{filter:brightness(1.08)}
 .b.o{background:none;color:var(--fg);border:1px solid var(--line)}
+.rev{margin-top:18px;display:grid;gap:18px;align-items:center}
+.rev img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line)}
+@media(min-width:800px){.rev{grid-template-columns:1fr 1fr}}
 .small{text-align:center;color:var(--mut);font-size:13px;margin-top:22px}
 .small a{color:inherit}
 :focus-visible{outline:2px solid #ffd98a;outline-offset:3px}
@@ -40,6 +43,7 @@ h2{font-size:24px;margin:0 0 10px;line-height:1.2}
   <div class="tick" aria-hidden="true">✓</div>
   <h1>Thanks! Check your inbox.</h1>
   <p>Your download link for <b id="name">your plug-in</b> is on its way by email.<br>Nothing after a couple of minutes? Look in your spam folder.</p>
+  <p id="dl" hidden style="margin-top:14px"><a class="b" href="https://remsplugins.gumroad.com/l/mdhuef">⬇ Download Thunderdoom</a></p>
 </div>
 <div class="pair">
   <div class="card warm"><h2>Follow the groove</h2>
@@ -49,9 +53,10 @@ h2{font-size:24px;margin:0 0 10px;line-height:1.2}
     <p>If this one helps you, a small tip helps me make others. It's optional and changes nothing about your download.</p>
     <a class="b" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">€3</a><a class="b" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">€5</a><a class="b" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">€10</a><a class="b o" href="https://buymeacoffee.com/remsplugins" target="_blank" rel="noopener">Other amount</a></div>
 </div>
+<div class="card rev"><div><h2>Like this one? Meet Revolution</h2><p>The synth with 3,000 presets, from lush pads to rave leads. Try the free 7-day demo.</p><a class="b" href="revolution.html">Discover Revolution</a><a class="b o" href="revolution.html#get">Try the free demo</a></div><img src="img/revolution/revolution-preview.gif" alt="Revolution synth preview" width="480" height="270" loading="lazy"></div>
 <p class="small">Tips go through Buy Me a Coffee, where you choose the amount. Your email is only used to send you the link and, if you ticked the box, news. Unsubscribe anytime. Emails are sent with Brevo. <a href="./">Back to the site</a></p>
 </div>
 <script>
-(function(){try{var p=new URLSearchParams(location.search).get('p');if(p&&/^[\w .'-]{1,30}$/.test(p))document.getElementById('name').textContent=p;}catch(e){}})();
+(function(){try{var p=new URLSearchParams(location.search).get('p');if(p&&/^[\w .'-]{1,30}$/.test(p))document.getElementById('name').textContent=p;if(p==='Thunderdoom')document.getElementById('dl').hidden=false;}catch(e){}})();
 </script>
 </body></html>
